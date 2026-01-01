@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <path fill="#ff9933" d="M0 0h640v160H0z"/>
+  <path fill="#fff" d="M0 160h640v160H0z"/>
+  <path fill="#138808" d="M0 320h640v160H0z"/>
+  <circle cx="320" cy="240" r="60" fill="#000080"/>
+  <circle cx="320" cy="240" r="55" fill="#fff"/>
+  <circle cx="320" cy="240" r="50" fill="#000080"/>
+  <circle cx="320" cy="240" r="45" fill="#fff"/>
+  <circle cx="320" cy="240" r="40" fill="#000080"/>
+  <circle cx="320" cy="240" r="35" fill="#fff"/>
+  <circle cx="320" cy="240" r="30" fill="#000080"/>
+  <circle cx="320" cy="240" r="25" fill="#fff"/>
+  <circle cx="320" cy="240" r="20" fill="#000080"/>
+  <circle cx="320" cy="240" r="15" fill="#fff"/>
+  <circle cx="320" cy="240" r="10" fill="#000080"/>
+  <circle cx="320" cy="240" r="5" fill="#fff"/>
+</svg>
